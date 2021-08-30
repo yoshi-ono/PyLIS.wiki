@@ -1,9 +1,9 @@
 The simplest run
-<br>最も単純な実行
+ <br>最も単純な実行
 ----------------
 
 Operate the robot with the arrow keys without reinforcement learning.
-<br>強化学習なしで矢印キーを使用してロボットを操作します。
+ <br>強化学習なしで矢印キーを使用してロボットを操作します。
 ```python
 import gym
 import gym.spaces
@@ -39,11 +39,11 @@ if __name__ == '__main__':
     main()
 ```
 Simple reinforcement learning
-<br>簡単な強化学習
+ <br>簡単な強化学習
 -----------------------------
 
 PPO is used as the RN algorithm and CNN as the NN model.
-<br>PPOはRNアルゴリズムとして使用され、CNNはNNモデルとして使用されます。
+ <br>PPOはRNアルゴリズムとして使用され、CNNはNNモデルとして使用されます。
 ```python
 import argparse
 import gym
@@ -87,13 +87,13 @@ if __name__ == '__main__':
         learn(args.env_name, args.filename, args.total_timesteps)
 ```
 Learning:
-<br>学ぶ：
+ <br>学ぶ：
 ```
 # Learn {学び}
 python examples/example_rl.py --env_name="FoodHuntingDiscrete-v0" --total_timesteps=10000 --filename="saved_model"
 ```
 Evaluation:
-<br>評価：
+ <br>評価：
 ```
 # Play without GUI {GUIなしでプレイ}
 python examples/example_rl.py --env_name="FoodHuntingDiscrete-v0" --total_timesteps=10000 --filename="saved_model" --play
@@ -102,7 +102,7 @@ python examples/example_rl.py --env_name="FoodHuntingDiscrete-v0" --total_timest
 python examples/example_rl.py --env_name="FoodHuntingDiscreteGUI-v0" --total_timesteps=10000 --filename="saved_model" --play
 ```
 More practical reinforcement learning
-<br>より実践的な強化学習
+ <br>より実践的な強化学習
 -------------------------------------
 
 Multi-processing is used to simultaneously execute multiple environments
@@ -111,11 +111,11 @@ calculation is performed and the model file is saved when the maximum
 value of the average episode reward is updated. When the average episode
 reward exceeds the specified threshold, learning is terminated
 (reward\_threshold parameter).
-<br>マルチプロセッシングは、複数の環境を同時に実行して計算時間を短縮するために使用されます（n \ _cpuパラメーター）。平均エピソード報酬の最大値が更新されると、計算中の監視が実行され、モデルファイルが保存されます。平均エピソード報酬が指定されたしきい値を超えると、学習は終了します（reward \ _thresholdパラメーター）。
+ <br>マルチプロセッシングは、複数の環境を同時に実行して計算時間を短縮するために使用されます（n_cpuパラメーター）。平均エピソード報酬の最大値が更新されると、計算中の監視が実行され、モデルファイルが保存されます。平均エピソード報酬が指定されたしきい値を超えると、学習は終了します（reward_thresholdパラメーター）。
 
--   Source code<br>ソースコード
+-   Source code <br>ソースコード
 
-    -   PyLIS/gym-foodhunting/agents/ppo\_agent.py<br>PyLIS / Gym-foodhunting / agent / ppo \ _agent.py
+    -   PyLIS/gym-foodhunting/agents/ppo\_agent.py <br>PyLIS / Gym-foodhunting / agent / ppo_agent.py
 ```
 cd gym-foodhunting
 
